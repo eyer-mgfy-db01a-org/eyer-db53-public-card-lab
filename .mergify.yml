@@ -23,3 +23,13 @@ queue_rules:
       - base=db58r4-target
     merge_conditions: []
     merge_method: merge
+  - name: db58r5lin
+    queue_conditions:
+      - base=db58r5lin-target
+    merge_conditions: []
+    merge_method: merge
+  - name: db58r5sig
+    queue_conditions:
+      - base=db58r5sig-target
+    merge_conditions: []
+    merge_method: merge
